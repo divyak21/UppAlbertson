@@ -1,0 +1,244 @@
+[
+  {
+    "description": "  As a partner user\n  I want to login to the Albertsons Partner Portal\n  So that I can access the partner resources and tools",
+    "elements": [
+      {
+        "description": "",
+        "id": "np;successful-login-to-albertsons-partner-portal-with-email-verification",
+        "keyword": "Scenario",
+        "line": 11,
+        "name": "Successful login to Albertsons Partner Portal with email verification",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2053601499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I have a valid test email account \"gmvendorexternaleditordiv27@yopmail.com\"",
+            "match": {
+              "location": "feature\\step_definitions\\albertsons-login-steps.js:30"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 358999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I have access to the YOPmail inbox \"gmvendorexternaleditordiv27\"",
+            "match": {
+              "location": "feature\\step_definitions\\albertsons-login-steps.js:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 125500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 12,
+            "name": "I navigate to the Albertsons Partner Portal login page",
+            "match": {
+              "location": "feature\\step_definitions\\albertsons-login-steps.js:40"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1663781599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 13,
+            "name": "I enter my email address for authentication",
+            "match": {
+              "location": "feature\\step_definitions\\albertsons-login-steps.js:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1235200700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "I click the Next button to proceed",
+            "match": {
+              "location": "feature\\step_definitions\\albertsons-login-steps.js:48"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 63945499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "I should be redirected to Microsoft authentication",
+            "match": {
+              "location": "feature\\step_definitions\\albertsons-login-steps.js:52"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2091699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 16,
+            "name": "I should receive a verification email",
+            "match": {
+              "location": "feature\\step_definitions\\albertsons-login-steps.js:56"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5014270899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "I open YOPmail to check my inbox",
+            "match": {
+              "location": "feature\\step_definitions\\albertsons-login-steps.js:60"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3391434600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "I find the verification email from Microsoft",
+            "match": {
+              "location": "feature\\step_definitions\\albertsons-login-steps.js:64"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 957961599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "I extract the OTP code from the email",
+            "match": {
+              "location": "feature\\step_definitions\\albertsons-login-steps.js:68"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5018518599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "I return to the login page",
+            "match": {
+              "location": "feature\\step_definitions\\albertsons-login-steps.js:72"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12405200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 21,
+            "name": "I enter the OTP code",
+            "match": {
+              "location": "feature\\step_definitions\\albertsons-login-steps.js:76"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 40023233599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 22,
+            "name": "I click the verify button",
+            "match": {
+              "location": "feature\\step_definitions\\albertsons-login-steps.js:80"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1232812400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 23,
+            "name": "I should be successfully logged into the Albertsons Partner Portal",
+            "match": {
+              "location": "feature\\step_definitions\\albertsons-login-steps.js:84"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3701191699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 24,
+            "name": "I should see the portal dashboard",
+            "match": {
+              "location": "feature\\step_definitions\\albertsons-login-steps.js:88"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 35696200
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 591132200
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login",
+            "line": 10
+          },
+          {
+            "name": "@smoke1",
+            "line": 10
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "np",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "np",
+    "tags": [],
+    "uri": "feature\\albertsons-login.feature"
+  }
+]
